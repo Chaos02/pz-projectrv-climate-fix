@@ -1,0 +1,9 @@
+{
+    "ContextMenu_ProjectRVFix_ToggleHeater": "Toggle RV Heater/AC",
+    "IGUI_ProjectRVFix_HeaterOn": "Heater/AC turned on.",
+    "IGUI_ProjectRVFix_HeaterOff": "Heater/AC turned off.",
+    "IGUI_ProjectRVFix_NoHeater": "This RV has no heater/AC installed.",
+    "IGUI_ProjectRVFix_NoPower": "No power - the RV's battery is dead.",
+    "IGUI_ProjectRVFix_VehicleUnreachable": "Can't reach this RV's systems right now - try again in a moment.",
+    "IGUI_ProjectRVFix_ClimateControlDisabled": "Climate control is disabled on this server."
+}

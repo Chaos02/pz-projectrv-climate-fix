@@ -1,0 +1,11 @@
+name=Project RV Fix
+id=ProjectRVFix
+description=Companion fix for [B42]PROJECT RV Interior. RV cabins are built from plain map tiles far outside the normal playable area, with no roof geometry for the engine's room detection to find - so every interior is permanently classed as outdoors. Rain always gets you wet inside, and cabin temperature always followed raw outdoor weather too, worst during rain (the base mod even has code to fill rain collectors placed inside the room, which is the same bug working as intended from its point of view). This mod always keeps you dry inside any RV interior, and - if the RV has a real, switched-on, powered Heater part (the same one behind the driver-seat radial toggle, doubling as AC) - pulls your temperature toward what that heater/AC is actually set to. No heater, heater off, or no battery charge means no correction: a desert-parked RV with the AC off still cooks you, a snowed-in one with no heater still freezes you. Adds a context-menu option to toggle that heater/AC from inside the interior, since the normal driver-seat toggle is unreachable once teleported in. Optional sandbox toggle (EnableCabinClimateControl, default on) turns the whole temperature behaviour off, leaving only the wetness fix. Two more issues (a tile bug in the school bus back seat row that blocks movement and disassembly, and odd furniture placement) are recorded in NOTES.md for a follow-up version. Requires PROJECT RV Interior. Load after it. [B42]PROJECT RV Interior is by Mickey Knox and all credit for the original mod belongs to them; this is a separate companion mod, not a repack. Source and issues: https://github.com/Chaos02/pz-projectrv-climate-fix
+author=Chaos02
+icon=icon.png
+poster=poster.png
+require=\PROJECTRVInterior42
+versionMin=42.0
+modversion=1.1.0
+category=features
+url=https://github.com/Chaos02/pz-projectrv-climate-fix

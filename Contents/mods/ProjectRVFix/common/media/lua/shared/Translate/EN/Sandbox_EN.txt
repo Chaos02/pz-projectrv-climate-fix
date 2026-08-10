@@ -1,0 +1,5 @@
+Sandbox_EN = {
+    Sandbox_ProjectRVFix = "Project RV Fix",
+    Sandbox_ProjectRVFix_EnableCabinClimateControl = "Respect vehicle Heater/AC for cabin temperature",
+    Sandbox_ProjectRVFix_EnableCabinClimateControl_tooltip = "When on, RV interior temperature follows the vehicle's own Heater part (if installed, switched on, and powered) instead of raw outdoor weather - so an unheated cabin in a heatwave or blizzard is NOT protected. When off, this mod applies no temperature correction at all inside RV interiors (full outdoor weather, same as vanilla PROJECT RV Interior). Wetness (rain) is always blocked either way - it isn't part of climate control, the cabin just physically has a roof."
+}

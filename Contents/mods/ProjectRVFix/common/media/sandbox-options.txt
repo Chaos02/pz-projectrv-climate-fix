@@ -1,0 +1,9 @@
+VERSION = 1,
+
+option ProjectRVFix.EnableCabinClimateControl
+{
+    type = boolean,
+    default = true,
+    page = ProjectRVFix,
+    translation = ProjectRVFix_EnableCabinClimateControl,
+}

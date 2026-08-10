@@ -1,0 +1,4 @@
+# The in-game Workshop uploader reports "missing mod.info" unless it is CRLF.
+mod.info text eol=crlf
+workshop.txt text eol=crlf
+*.png binary
